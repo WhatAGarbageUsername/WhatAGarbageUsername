@@ -20,13 +20,13 @@
 ----
 #### Learning
 
-[![My Skills](https://skillicons.dev/icons?i=java,c,bash)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,c,bash,cpp)](https://skillicons.dev)
 
 ----
 
 #### Want to Learn 
 
-[![My Skills](https://skillicons.dev/icons?i=androidstudio,aws,blender,cs,cpp,docker,go,godot,js,kotlin,lua,opencv,rust,sqlite,ts,unity,unreal)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=androidstudio,aws,blender,cs,docker,go,godot,js,kotlin,lua,opencv,rust,sqlite,ts,unity,unreal)](https://skillicons.dev)
 
 ----
 
