@@ -15,12 +15,12 @@
 
 #### Proficient 
 
-[![My Skills](https://skillicons.dev/icons?i=py,neovim,github,vscode)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,neovim,github,vscode,c,java,bash)](https://skillicons.dev)
 
 ----
 #### Learning
 
-[![My Skills](https://skillicons.dev/icons?i=java,c,bash,cpp)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp)](https://skillicons.dev)
 
 ----
 
